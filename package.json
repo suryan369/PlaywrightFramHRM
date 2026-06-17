@@ -1,0 +1,29 @@
+{
+  "name": "playfram",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test_dev": "cross-env ENV_NAME=dev npx playwright test ",
+    "test_dev_smoke": "cross-env ENV_NAME=dev npx playwright test --grep=@smoke --headed",
+    "test_demo": "cross-env ENV_NAME=demo npx playwright test temp-test.spec.ts",
+    "test_demo1": "cross-env ENV_NAME=demo npx playwright test login-module.spec.ts --project=chromium --headed",
+    "test_demo_cr_hd": "cross-env ENV_NAME=demo npx playwright test temp-test.spec.ts --project=chromium --headed",
+    "test_demo_ui": "cross-env ENV_NAME=demo npx playwright test login-module.spec.ts --ui",
+    "test_uat_cr_hd": "cross-env ENV_NAME=demo npx playwright test --project=chromium --grep=@UAT --headed",
+    "test_demo_hd_vi": "cross-env ENV_NAME=demo npx playwright test --project=chromium --grep=@visual ",
+    "test_demo_fal": "cross-env ENV_NAME=demo npx playwright test --project=chromium --last-failed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.2"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^17.4.2"
+  }
+}
