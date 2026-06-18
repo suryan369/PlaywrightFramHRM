@@ -31,8 +31,8 @@ test('[Login] verify thet the user cannot login with invalid password', {
      * This way we can keep our test data organized and maintainable.
      */
     await loginPage.loginOrangeHrm(userName, loginData.wrong_password);
-    //await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('Invalid credentials');
-    await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('hhhjkkjjh');
+    await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('Invalid credentials');
+    // await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('hhhjkkjjh');
     await expect(loginPage.userNameInput).toBeVisible();
 
 })
