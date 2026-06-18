@@ -32,7 +32,7 @@ test('[Login] verify thet the user cannot login with invalid password', {
      */
     await loginPage.loginOrangeHrm(userName, loginData.wrong_password);
     await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('Invalid credentials');
-    // await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('hhhjkkjjh');
+    // await expect(loginPage.invalidCredentialsErrorpopup).toHaveText('hhhjkkjjh');,,,,
     await expect(loginPage.userNameInput).toBeVisible();
 
 })
